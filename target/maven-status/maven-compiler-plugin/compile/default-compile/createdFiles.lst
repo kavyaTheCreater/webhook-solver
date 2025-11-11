@@ -1,0 +1,6 @@
+com\webhooksolver\model\WebhookResponse.class
+com\webhooksolver\WebhookSolverApplication.class
+com\webhooksolver\config\AppStartupRunner.class
+com\webhooksolver\model\WebhookRequest.class
+com\webhooksolver\model\SolutionRequest.class
+com\webhooksolver\service\WebhookService.class
